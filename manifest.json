@@ -1,0 +1,25 @@
+{
+"name": "coretinchart — Journal & Portofolio",
+"short_name": "coretinchart",
+"description": "Trading journal, prop firm tracker, dan kalkulator risiko.",
+"start_url": "./index.html",
+"scope": "./",
+"display": "standalone",
+"orientation": "portrait",
+"background_color": "#0B0F19",
+"theme_color": "#0B0F19",
+"icons": [
+{
+"src": "https://placehold.co/192x192/111827/D4AF37.png?text=CC",
+"sizes": "192x192",
+"type": "image/png",
+"purpose": "any maskable"
+},
+{
+"src": "https://placehold.co/512x512/111827/D4AF37.png?text=CC",
+"sizes": "512x512",
+"type": "image/png",
+"purpose": "any maskable"
+}
+]
+}
